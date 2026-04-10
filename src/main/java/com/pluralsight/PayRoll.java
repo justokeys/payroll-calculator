@@ -5,6 +5,7 @@ import java.util.Scanner;
 public class PayRoll {
     public static void main(String[] args) {
 
+        //Exercise 4
         Scanner theScanner = new Scanner(System.in);
 
         System.out.println("what is your name?");
@@ -18,16 +19,16 @@ public class PayRoll {
         System.out.println("What is your hourly rate?");
 
         double hourlyR = theScanner.nextDouble();
-
         double grossPay = hourlyR * hourW;
 
+
+        //(Optional) if Statement overtime pay
         double overTimePay = (40 * hourlyR) + (hourW - 40) * (hourlyR * 1.5);
 
-
         if (hourW <= 40) {
-            System.out.println(name + " your Pay for the week is: " + grossPay);
+            System.out.printf( "%s your Pay for the week is: $ %.2f", name, grossPay);
         } else {
-            System.out.println(name + " your pay for the week is: " + overTimePay);
+            System.out.printf( "%s your Pay for the week is: $ %.2f", name, overTimePay);
         }
 
 
